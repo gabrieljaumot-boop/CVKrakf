@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy | YourCVy</title>
+<meta name="description" content="How YourCVy handles your CV data, what leaves your browser, and what doesn't.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://yourcvy.com/privacy.html">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0e0e0e;--paper:#f5f0e8;--gold:#c9a84c;--slate:#4a5568}
+body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
+header{padding:20px 60px;border-bottom:1px solid rgba(201,168,76,0.2)}
+header a{text-decoration:none;font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;color:var(--ink)}
+header a span{color:var(--gold);font-style:italic}
+main{max-width:760px;margin:0 auto;padding:70px 24px 100px}
+h1{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,46px);font-weight:900;margin-bottom:8px;letter-spacing:-0.02em}
+.updated{color:var(--slate);font-size:0.85rem;margin-bottom:48px}
+h2{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;margin:40px 0 14px}
+p,li{color:#2a2a2a;font-size:0.98rem;margin-bottom:14px}
+ul{padding-left:22px}
+a{color:var(--gold)}
+.note{background:rgba(201,168,76,0.1);border-left:3px solid var(--gold);padding:16px 20px;font-size:0.9rem;color:var(--slate);margin:32px 0}
+footer{padding:40px 60px;text-align:center;color:var(--slate);font-size:0.8rem;border-top:1px solid rgba(201,168,76,0.2)}
+footer a{color:var(--slate);margin:0 10px}
+@media(max-width:640px){header,footer{padding:20px 24px}}
+</style>
+</head>
+<body>
+<header><a href="/">Your<span>CVy</span></a></header>
+<main>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: 20 September 2026</p>
+
+  <p>YourCVy ("we", "us") is an AI-powered CV builder available at yourcvy.com. This policy explains what happens to your data when you use it.</p>
+
+  <h2>What happens when you upload your CV</h2>
+  <p>When you upload a CV (PDF or Word), it's sent over an encrypted (HTTPS) connection to our AI — through a small proxy function we run on Netlify — so Claude (Anthropic's AI) can read it and extract your details. We don't store the file or its extracted content on our servers, and don't use it for anything other than generating your CV in that session. If you close the tab, nothing is kept.</p>
+
+  <h2>The AI coach chat</h2>
+  <p>The AI chat feature sends the messages you type — and relevant context from your CV that you're actively discussing — to Anthropic's Claude API, through that same proxy function. This is necessary for the AI to respond. That request is not stored by us; it is used only to generate the reply. Anthropic's own handling of API requests is governed by <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a>.</p>
+
+  <h2>Emailing your CV</h2>
+  <p>If you choose to have your finished CV emailed to you, the email address you provide and the generated PDF are sent via a third-party transactional email service to deliver that one message. They are not added to a mailing list and not used for marketing.</p>
+
+  <h2>Payment</h2>
+  <p>Downloading your CV as a PDF is a one-time, one-off payment. Payments are intended to be processed by a third-party payment processor (such as Stripe) — YourCVy itself never sees or stores your card details.</p>
+  <div class="note">If you reached this page before a payment provider was fully switched on, no payment details are collected — see the on-page notice at checkout for the current status.</div>
+
+  <h2>Cookies &amp; analytics</h2>
+  <p>YourCVy does not currently use tracking cookies or advertising pixels. If we add privacy-respecting, cookie-free analytics in the future (to understand aggregate traffic — never individual CV content), this policy will be updated first.</p>
+
+  <h2>Your rights</h2>
+  <p>Because we don't store your CV data or create an account for you, there is generally nothing tied to you for us to retrieve or delete. If you have any question about a specific interaction (e.g. an email receipt), contact us using the details below and we'll help.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>We may update this policy as the product evolves. The "last updated" date at the top will always reflect the latest version.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy? Email <a href="mailto:hello@yourcvy.com">hello@yourcvy.com</a>.</p>
+</main>
+<footer>
+  <div><a href="/">Home</a> · <a href="/terms.html">Terms of Service</a></div>
+  <p style="margin-top:16px">© 2025–2026 YourCVy</p>
+</footer>
+</body>
+</html>
