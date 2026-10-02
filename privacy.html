@@ -1,72 +1,455 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en-GB">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy | YourCVy</title>
-<meta name="description" content="How YourCVy handles your CV data, what leaves your browser, and what doesn't.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://yourcvy.com/privacy.html">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✦</text></svg>">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy: What Happens to Your CV | YourCVy</title>
+<meta name="description" content="What happens to your CV on YourCVy: what is sent to our AI provider, what stays in your browser tab, payments by Stripe, no cookies, and your data rights.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://yourcvy.com/privacy">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="YourCVy">
+<meta property="og:locale" content="en_GB">
+<meta property="og:url" content="https://yourcvy.com/privacy">
+<meta property="og:title" content="Privacy policy: what happens to your CV">
+<meta property="og:description" content="What is sent to our AI provider, what stays in your browser tab, payments by Stripe, no cookies, and your data rights, in plain English.">
+<meta property="og:image" content="https://yourcvy.com/og-image-2026-10.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="YourCVy AI CV builder: one CV shown in several layouts and colour schemes">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c9a84c">
+
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{--ink:#0e0e0e;--paper:#f5f0e8;--gold:#c9a84c;--slate:#4a5568}
-body{font-family:'DM Sans',sans-serif;background:var(--paper);color:var(--ink);line-height:1.7}
-header{padding:20px 60px;border-bottom:1px solid rgba(201,168,76,0.2)}
-header a{text-decoration:none;font-family:'Playfair Display',serif;font-size:1.3rem;font-weight:900;color:var(--ink)}
-header a span{color:var(--gold);font-style:italic}
-main{max-width:760px;margin:0 auto;padding:70px 24px 100px}
-h1{font-family:'Playfair Display',serif;font-size:clamp(32px,5vw,46px);font-weight:900;margin-bottom:8px;letter-spacing:-0.02em}
-.updated{color:var(--slate);font-size:0.85rem;margin-bottom:48px}
-h2{font-family:'Playfair Display',serif;font-size:1.4rem;font-weight:700;margin:40px 0 14px}
-p,li{color:#2a2a2a;font-size:0.98rem;margin-bottom:14px}
-ul{padding-left:22px}
-a{color:var(--gold)}
-.note{background:rgba(201,168,76,0.1);border-left:3px solid var(--gold);padding:16px 20px;font-size:0.9rem;color:var(--slate);margin:32px 0}
-footer{padding:40px 60px;text-align:center;color:var(--slate);font-size:0.8rem;border-top:1px solid rgba(201,168,76,0.2)}
-footer a{color:var(--slate);margin:0 10px}
-@media(max-width:640px){header,footer{padding:20px 24px}}
-</style>
+<link rel="manifest" href="/site.webmanifest">
+
+<link rel="preload" href="/assets/fonts/playfair-display-normal-400_900-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css">
+<link rel="stylesheet" href="/assets/css/site.css">
+<script defer src="/assets/js/site.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://yourcvy.com/privacy#webpage",
+      "url": "https://yourcvy.com/privacy",
+      "name": "Privacy policy: what happens to your CV",
+      "description": "What happens to your CV on YourCVy: what is sent to our AI provider, what stays in your browser tab, payments by Stripe, no cookies, and your data rights.",
+      "inLanguage": "en-GB",
+      "isPartOf": { "@id": "https://yourcvy.com/#website" },
+      "publisher": { "@id": "https://yourcvy.com/#org" },
+      "datePublished": "2026-10-01",
+      "dateModified": "2026-10-01",
+      "image": "https://yourcvy.com/og-image-2026-10.png",
+      "breadcrumb": { "@id": "https://yourcvy.com/privacy#breadcrumb" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://yourcvy.com/privacy#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yourcvy.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Privacy policy", "item": "https://yourcvy.com/privacy" }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<header><a href="/">Your<span>CVy</span></a></header>
-<main>
-  <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 20 September 2026</p>
+<a class="skip-link" href="#main">Skip to main content</a>
 
-  <p>YourCVy ("we", "us") is an AI-powered CV builder available at yourcvy.com. This policy explains what happens to your data when you use it.</p>
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="logo" href="/" aria-label="YourCVy home">Your<span>CVy</span></a>
+    <nav id="site-nav" class="site-nav" aria-label="Main">
+      <ul class="site-nav__list" role="list">
+        <li><a href="/cv-templates/">CV templates</a></li>
+        <li><a href="/#how-it-works">How it works</a></li>
+        <li><a href="/pricing/">Pricing</a></li>
+        <li><a href="/cv-guides/">CV guides</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary site-header__cta" href="/#upload" data-action="upload">Upload your CV</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="nav-toggle__icon" aria-hidden="true"></span>
+      <span class="sr-only">Menu</span>
+    </button>
+  </div>
+</header>
 
-  <h2>What happens when you upload your CV</h2>
-  <p>When you upload a CV (PDF or Word), it's sent over an encrypted (HTTPS) connection to our AI — through a small proxy function we run on Netlify — so Claude (Anthropic's AI) can read it and extract your details. We don't store the file or its extracted content on our servers, and don't use it for anything other than generating your CV in that session. If you close the tab, nothing is kept.</p>
+<main id="main">
+<article aria-labelledby="page-title">
+  <!-- Privacy policy (GDPR / UK GDPR Art. 13). Every statement here must match the real
+       data flows of v2 (SPEC §1): Netlify hosting + 2 server functions, Anthropic API for
+       parsing and the coach, Stripe Checkout (redirect), self-hosted fonts and code libraries
+       (/assets/vendor, loaded on demand), sessionStorage draft, no cookies, no analytics. Update the date in
+       the byline and in the JSON-LD whenever the content changes. -->
+  <header class="article-header section--cream">
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li><span aria-current="page">Privacy policy</span></li>
+        </ol>
+      </nav>
+      <p class="eyebrow">Legal</p>
+      <h1 id="page-title">Privacy <span class="accent">policy</span></h1>
+      <p class="lede">What YourCVy does with your data, in plain English: what leaves your browser, who receives it, how long it’s kept and what your rights are. We wrote it to match exactly what the site does.</p>
+      <p class="byline"><img src="/favicon.svg" alt="" width="28" height="28"><span>By <strong>the YourCVy team</strong></span><span class="byline__sep" aria-hidden="true">·</span><span>Last updated <time datetime="2026-10-01">1 October 2026</time></span></p>
 
-  <h2>The AI coach chat</h2>
-  <p>The AI chat feature sends the messages you type — and relevant context from your CV that you're actively discussing — to Anthropic's Claude API, through that same proxy function. This is necessary for the AI to respond. That request is not stored by us; it is used only to generate the reply. Anthropic's own handling of API requests is governed by <a href="https://www.anthropic.com/legal/privacy" target="_blank" rel="noopener">Anthropic's privacy policy</a>.</p>
+      <section class="callout measure" aria-labelledby="summary-h" style="margin-top:28px">
+        <h2 class="callout__title" id="summary-h"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>In short</h2>
+        <ul class="check-list" role="list">
+          <li>No account, no cookies, no analytics, no ads.</li>
+          <li>We don’t keep your CV. YourCVy has no database, and your draft lives only in your browser tab until you close it.</li>
+          <li>To read your CV and run the AI coach, your CV content is sent over HTTPS to our AI provider, Anthropic. Anthropic doesn’t use it to train its models and deletes it within 30 days under its current policy.</li>
+          <li>Payments go through Stripe. We never see your full card number.</li>
+          <li>You have the right to access, correct and delete your data, to object, and to complain to a data protection authority.</li>
+        </ul>
+      </section>
+    </div>
+  </header>
 
-  <h2>Emailing your CV</h2>
-  <p>If you choose to have your finished CV emailed to you, the email address you provide and the generated PDF are sent via a third-party transactional email service to deliver that one message. They are not added to a mailing list and not used for marketing.</p>
+  <div class="container article-layout">
+    <aside class="article-aside">
+      <nav class="toc" aria-label="On this page">
+        <p class="toc__title">On this page</p>
+        <ol>
+          <li><a href="#controller">Who is responsible</a></li>
+          <li><a href="#overview">Your data at a glance</a></li>
+          <li><a href="#hosting">Visiting the website</a></li>
+          <li><a href="#upload">Uploading your CV</a></li>
+          <li><a href="#ai-coach">The AI coach</a></li>
+          <li><a href="#draft">Your draft, photo and PDF</a></li>
+          <li><a href="#libraries">Code libraries and fonts</a></li>
+          <li><a href="#payments">Payments</a></li>
+          <li><a href="#emails">Emails and withdrawal requests</a></li>
+          <li><a href="#cookies">Cookies and device storage</a></li>
+          <li><a href="#transfers">Recipients and transfers</a></li>
+          <li><a href="#retention">How long data is kept</a></li>
+          <li><a href="#automated">Profiling, security, children</a></li>
+          <li><a href="#rights">Your rights</a></li>
+          <li><a href="#changes">Changes to this policy</a></li>
+          <li><a href="#faq">Questions</a></li>
+        </ol>
+      </nav>
+    </aside>
 
-  <h2>Payment</h2>
-  <p>Downloading your CV as a PDF is a one-time, one-off payment. Payments are intended to be processed by a third-party payment processor (such as Stripe) — YourCVy itself never sees or stores your card details.</p>
-  <div class="note">If you reached this page before a payment provider was fully switched on, no payment details are collected — see the on-page notice at checkout for the current status.</div>
+    <div class="article-body prose">
+      <section id="controller">
+        <h2>Who is responsible</h2>
+        <p>YourCVy (yourcvy.com) is responsible for the processing of your personal data described in this policy. In data protection law this is called the <em>controller</em>. The rules that apply are the EU General Data Protection Regulation (GDPR) and, for people in the UK, the UK GDPR and the Data Protection Act 2018.</p>
+        <p>Contact: <a href="mailto:hello@yourcvy.com">hello@yourcvy.com</a>. We haven’t appointed a data protection officer, so please send every privacy question or request to that address.</p>
+      </section>
 
-  <h2>Cookies &amp; analytics</h2>
-  <p>YourCVy does not currently use tracking cookies or advertising pixels. If we add privacy-respecting, cookie-free analytics in the future (to understand aggregate traffic — never individual CV content), this policy will be updated first.</p>
+      <section id="overview">
+        <h2>Your data at a glance</h2>
+        <p>All personal data we process comes from you: from the files you upload, what you type and the technical data your browser sends. Here is every flow on one screen. Each one is explained in detail below.</p>
+        <div class="table-wrap" role="region" aria-label="Overview of data processing at YourCVy" tabindex="0">
+          <table>
+            <thead>
+              <tr><th scope="col">When</th><th scope="col">What data</th><th scope="col">Who receives it</th><th scope="col">Legal basis (GDPR)</th><th scope="col">How long</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">You open any page</th><td>IP address, date and time, page requested, browser, referring page</td><td>Netlify (hosting)</td><td>Art. 6(1)(f)</td><td>A short period under Netlify’s rules</td></tr>
+              <tr><th scope="row">You upload a CV</th><td>The PDF file, or the text of your CV</td><td>Our server function on Netlify, then Anthropic</td><td>Art. 6(1)(b); Art. 9(2)(a) for sensitive data</td><td>Not kept by YourCVy; deleted by Anthropic within 30 days</td></tr>
+              <tr><th scope="row">You use the AI coach</th><td>Your messages, the CV text (without email, phone, date of birth, web links and photo), layout and colour names</td><td>Our server function on Netlify, then Anthropic</td><td>Art. 6(1)(b); Art. 9(2)(a) for sensitive data</td><td>Not kept by YourCVy; deleted by Anthropic within 30 days</td></tr>
+              <tr><th scope="row">You edit your draft</th><td>Your CV, design settings, photo</td><td>Nobody: it stays in your browser tab</td><td>Art. 6(1)(b)</td><td>Until you close the tab</td></tr>
+              <tr><th scope="row">You pay for a download</th><td>Email address, payment details, name, country, layout and colour names</td><td>Stripe</td><td>Art. 6(1)(b) and (c)</td><td>As tax law requires, usually 6 to 10 years</td></tr>
+              <tr><th scope="row">You email us</th><td>Email address, your message</td><td>Our email provider</td><td>Art. 6(1)(b), (c) or (f)</td><td>Until dealt with, at most 12 months unless the law requires longer</td></tr>
+              <tr><th scope="row">You use the withdrawal form</th><td>Name, email address, date of purchase or receipt number, your message, technical data</td><td>Netlify, which checks it for spam with Akismet</td><td>Art. 6(1)(b) and (c)</td><td>Deleted with the related emails, at most 12 months unless the law requires longer</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>You don’t have to give us any personal data. Without CV content we can’t build your CV, and without payment details you can’t buy a download. We don’t sell or rent your data, and we don’t use it for advertising.</p>
+      </section>
 
-  <h2>Your rights</h2>
-  <p>Because we don't store your CV data or create an account for you, there is generally nothing tied to you for us to retrieve or delete. If you have any question about a specific interaction (e.g. an email receipt), contact us using the details below and we'll help.</p>
+      <section id="hosting">
+        <h2>Visiting the website</h2>
+        <p>Our website and our two small server functions run on <strong>Netlify, Inc.</strong> (USA), which acts as our processor. When you open a page, your browser automatically sends the technical data every website needs in order to respond: your IP address, the date and time, the page or file requested, your browser and operating system, and the page you came from. Netlify uses this to deliver the site and to protect it against abuse and attacks, and keeps it for a limited period under its own rules.</p>
+        <p>One server function talks to our AI provider, the other to Stripe. They write short technical logs: the type of request, whether it worked, how long it took and how much text the AI processed. <strong>They never log your CV, your messages or your payment details.</strong> Netlify keeps these function logs for between 1 and 7 days, depending on the plan.</p>
+        <p>To stop scripts from abusing the AI, the AI function holds your IP address in its working memory to count your requests over 10-minute windows. It isn’t written to a log or a database, and it’s discarded at the latest when the function shuts down.</p>
+        <p><strong>Legal basis:</strong> Art. 6(1)(f) GDPR. Our legitimate interest is running a secure, reliable website and protecting the AI service from misuse.</p>
+      </section>
 
-  <h2>Changes to this policy</h2>
-  <p>We may update this policy as the product evolves. The "last updated" date at the top will always reflect the latest version.</p>
+      <section id="upload">
+        <h2>Uploading your CV</h2>
+        <p>When you choose a file, your browser reads it on your device first. What happens next depends on the file:</p>
+        <ul>
+          <li><strong>PDF up to 4 MB:</strong> the file itself, including any photo or images inside it, is sent over an encrypted (HTTPS) connection to our server function, which passes it on to Anthropic’s API.</li>
+          <li><strong>Larger PDFs and Word (.docx) files:</strong> your browser extracts the text, and only that text is sent the same way.</li>
+        </ul>
+        <p>Claude, an AI model made by Anthropic, reads the CV and returns your details (name, contact details, work history, education, skills, languages and any other sections) as structured data. Our server function passes the result straight back to your browser, where you check and edit it. The function doesn’t save the file or its content. If the AI can’t be reached, a basic reader built into the page fills in the draft instead, and the page tells you so.</p>
+        <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR. The processing is needed to provide the service you ask for.</p>
 
-  <h2>Contact</h2>
-  <p>Questions about this policy? Email <a href="mailto:hello@yourcvy.com">hello@yourcvy.com</a>.</p>
+        <h3 id="anthropic">What Anthropic does with your data</h3>
+        <p>Anthropic acts as our processor under its <a href="https://www.anthropic.com/legal/commercial-terms" rel="noopener">Commercial Terms</a> and <a href="https://www.anthropic.com/legal/data-processing-addendum" rel="noopener">Data Processing Addendum</a>. For customers in the EEA, the UK and Switzerland, Anthropic’s contracting company is Anthropic Ireland, Limited (Dublin, Ireland). The processing itself takes place mainly in the USA, by Anthropic, PBC and the <a href="https://trust.anthropic.com/subprocessors" rel="noopener">sub-processors</a> it lists.</p>
+        <ul>
+          <li><strong>No training:</strong> Anthropic’s commercial terms don’t allow it to train its models on the content we send.</li>
+          <li><strong>Automatic deletion:</strong> under Anthropic’s current <a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data" rel="noopener">API data retention policy</a> (updated 1 July 2026), inputs and outputs are deleted within 30 days. Anthropic may keep them longer only where it needs to enforce its Usage Policy (content flagged as violating it can be kept for up to 2 years, and the related safety classification scores for up to 7 years) or where the law requires it.</li>
+        </ul>
+
+        <div class="callout callout--warn" id="sensitive">
+          <p class="callout__title"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>Tip: leave out sensitive data you don’t need</p>
+          <p>CVs sometimes contain information about health or disability, religion, ethnic origin, political opinions or trade union membership (a photo can reveal some of this too), or ID numbers, a full date of birth and a full home address. A good CV rarely needs any of it, and for UK and Irish applications a photo and date of birth are usually left out (see our guide to <a href="/photo-on-cv/">photos on a CV</a>). Please remove anything you don’t want processed before you upload.</p>
+          <p>If you choose to include such special category data, we process it only to build your CV, based on your explicit consent, which you give by deciding to include it after reading this notice (Art. 9(2)(a) GDPR). You can withdraw your consent at any time by deleting the information from your draft or closing the tab. This doesn’t affect processing that has already taken place.</p>
+        </div>
+      </section>
+
+      <section id="ai-coach">
+        <h2>The AI coach</h2>
+        <p>The coach is an AI system, not a person, and it says so in the chat. Each time you send a message, our server function sends Anthropic:</p>
+        <ul>
+          <li>your message and the earlier messages in the conversation (up to the last 24);</li>
+          <li>the text of your current CV draft, <strong>without your email address, phone number, date of birth, web links or photo</strong>, so that the advice fits your CV;</li>
+          <li>the names of the layout and colour scheme you have chosen.</li>
+        </ul>
+        <p>Anything you paste into the chat, such as a job advert, is sent too. The reply comes straight back to your browser. YourCVy doesn’t save the conversation, and it disappears when you close the tab. Anthropic handles the data as described above: no training, and deletion within 30 days under its current policy. Our guide to <a href="/improve-your-cv-with-ai/">improving your CV with AI</a> explains how to get useful answers from the coach.</p>
+        <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR, plus Art. 9(2)(a) GDPR for any special category data you choose to include.</p>
+      </section>
+
+      <section id="draft">
+        <h2>Your draft, photo and PDF</h2>
+        <p>Your draft CV, your design choices (layout, colours, font, text size, paper size) and any photo you add are kept in your browser’s <strong>session storage</strong> for this tab, so that reloading the page or coming back from the payment page doesn’t lose your work. Session storage belongs to this one tab on this one device: other websites can’t read it, it isn’t sent to us, and your browser deletes it when you close the tab. Some browsers bring it back if you reopen a closed tab or restore your last session, so on a shared or public computer use a private window, or clear this site’s data when you’re done.</p>
+        <ul>
+          <li><strong>Your photo:</strong> a photo you add in the editor is resized in your browser and stays there. It isn’t sent to us or to Anthropic and appears only in your preview and your PDF. (If the PDF you upload already contains a photo, that file is sent for reading as described under <a href="#upload">Uploading your CV</a>.)</li>
+          <li><strong>Your PDF:</strong> it is created in your browser and saved straight to your device. We don’t receive a copy, so keep your file safe.</li>
+          <li><strong>After a payment:</strong> the Stripe payment reference is kept in the same session storage, so that you can download your PDF again while the tab is open.</li>
+          <li><strong>The coach hint:</strong> if you close the small pop-up that introduces the AI coach, session storage remembers it, so the hint doesn’t keep coming back.</li>
+        </ul>
+        <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR. Session storage is strictly necessary for the service you ask for, so it doesn’t need your consent (see <a href="#cookies">Cookies and device storage</a>).</p>
+
+        <aside class="cta-inline" aria-label="Try YourCVy with the sample CV">
+          <div>
+            <h3>Try it with the sample CV first</h3>
+            <p>The sample is a fictional person, so you can explore every layout and colour scheme without uploading anything of your own.</p>
+          </div>
+          <div class="cta-inline__actions"><a class="btn btn--primary" href="/?layout=centered&amp;palette=linen&amp;sample=1">Open the sample CV</a></div>
+        </aside>
+      </section>
+
+      <section id="libraries">
+        <h2>Code libraries and fonts</h2>
+        <p>Everything our pages need is served from our own domain, yourcvy.com: pages, styles, fonts and code. We don’t use Google Fonts, any other font service or any third-party code library service (CDN), so your browser does not contact other companies when you visit.</p>
+        <p>Four open-source libraries are loaded from yourcvy.com only when you need them: pdf.js and mammoth to read a PDF or Word file when you upload a CV, and html2canvas and jsPDF to create your PDF when you download it. They run on your device, so loading them sends nothing about you to anyone else.</p>
+      </section>
+
+      <section id="payments">
+        <h2>Payments</h2>
+        <p>Payments are handled by <strong>Stripe</strong>. For businesses in the European Economic Area, Stripe’s contracting company is Stripe Payments Europe, Limited (Dublin, Ireland). When you click “Pay €5 and download”, you are taken to Stripe’s secure payment page. Stripe collects what it needs to take the payment: your email address, your payment details and, depending on the payment method, your name and your country or billing address, plus technical data about your device and connection to prevent fraud. <strong>We never see your full card number.</strong></p>
+        <p>We send Stripe the product, the price, the names of the layout and colour scheme you chose (which can also appear on the payment page and your receipt) and the version of our terms that applies. After payment we can see in our Stripe account your email address, name and country, the amount, date and status of the payment, and limited card details such as the card brand and last four digits. Stripe sends your receipt by email. The price and payment rules are in our <a href="/terms#price">terms</a> and on the <a href="/pricing/">pricing page</a>.</p>
+        <p>Stripe processes payment data on our behalf, and it is an independent controller for some purposes, such as preventing fraud and meeting its own legal and regulatory duties. See <a href="https://stripe.com/privacy" rel="noopener">Stripe’s privacy policy</a>. If you pay with a wallet such as Apple Pay or Google Pay, or save your details with Stripe’s own Link service, the provider of that service also processes your data under its own terms.</p>
+        <p><strong>Legal bases:</strong> Art. 6(1)(b) GDPR (to perform our contract with you) and Art. 6(1)(c) GDPR (to meet tax and accounting duties). We keep payment records for as long as tax and accounting law requires, usually between 6 and 10 years.</p>
+        <p>While downloads are free during our launch period, no payment is taken and none of this happens.</p>
+      </section>
+
+      <section id="emails">
+        <h2>Emails and withdrawal requests</h2>
+        <!-- Maintenance: once the hello@ mailbox is set up, name the email provider and its
+             country here and in the recipients table (#transfers), with its real transfer
+             safeguard. The withdrawal form is the Netlify Form "withdrawal" in terms.html. -->
+        <p>If you email <a href="mailto:hello@yourcvy.com">hello@yourcvy.com</a>, for example with a question, a <a href="/terms#refunds">refund request</a> or a privacy request, we use your email address and your message to reply and to deal with it. Our email service provider processes them on our behalf.</p>
+        <p>If you use our <a href="/terms#withdraw-how">online withdrawal form</a>, our host Netlify stores what you enter (your name, email address, date of purchase or receipt number and any message) for us, together with technical data about the submission such as your IP address. Netlify checks each submission for spam with Akismet, a service of Automattic Inc. (USA). We use the submission only to process your withdrawal and confirm it to you by email, and we delete it together with the related emails.</p>
+        <p><strong>Legal basis:</strong> Art. 6(1)(b) GDPR when it is about a purchase, Art. 6(1)(c) GDPR when we have to document a request, and otherwise Art. 6(1)(f) GDPR (our legitimate interest in answering you). We delete emails once they are dealt with, at the latest after 12 months, unless the law requires us to keep them longer, for example when they relate to a refund.</p>
+      </section>
+
+      <section id="cookies">
+        <h2>Cookies and device storage</h2>
+        <p><strong>YourCVy sets no cookies.</strong> We use no analytics, no advertising pixels, no social media plug-ins and no tracking of any kind, which is why there is no cookie banner.</p>
+        <p>The only things we store on your device are in this tab’s session storage: your draft and settings, the payment reference after a purchase, and a note that you closed the coach hint, as described in <a href="#draft">Your draft, photo and PDF</a>. They are strictly necessary for the service you ask for, so they don’t need your consent under the EU and UK rules on device storage (Art. 5(3) of the ePrivacy Directive and regulation 6 of the UK Privacy and Electronic Communications Regulations). Your browser deletes them when you close the tab.</p>
+        <p>When you go to Stripe’s payment page, Stripe may use cookies and similar technologies on its own website, for example to prevent fraud. See <a href="https://stripe.com/legal/cookies-policy" rel="noopener">Stripe’s cookie policy</a>. If anything changes on our side, we will update this policy first.</p>
+      </section>
+
+      <section id="transfers">
+        <h2>Recipients and international transfers</h2>
+        <p>These are the only companies that receive personal data through YourCVy:</p>
+        <div class="table-wrap" role="region" aria-label="Recipients of personal data and transfer safeguards" tabindex="0">
+          <table>
+            <thead>
+              <tr><th scope="col">Recipient</th><th scope="col">What for</th><th scope="col">Role</th><th scope="col">Location and safeguard</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Netlify, Inc.</th><td>Hosting, server functions, technical logs, storing withdrawal-form submissions</td><td>Processor (data processing agreement in Netlify’s terms)</td><td>USA: EU Standard Contractual Clauses in Netlify’s agreement, and the EU–US Data Privacy Framework where Netlify relies on it</td></tr>
+              <tr><th scope="row">Anthropic (Anthropic Ireland, Limited; Anthropic, PBC)</th><td>Reading your CV, the AI coach</td><td>Processor (Anthropic’s Data Processing Addendum)</td><td>Mainly USA: EU Standard Contractual Clauses and the UK Addendum in Anthropic’s Data Processing Addendum</td></tr>
+              <tr><th scope="row">Stripe</th><td>Payments, receipts, fraud prevention</td><td>Processor for payments; independent controller for its own legal and fraud-prevention purposes</td><td>Ireland (EU), with transfers to the USA under Standard Contractual Clauses and the Data Privacy Framework where Stripe relies on it</td></tr>
+              <tr><th scope="row">Automattic Inc. (Akismet)</th><td>Spam check of withdrawal-form submissions</td><td>Service provider used by Netlify for Netlify Forms</td><td>USA: the EU–US Data Privacy Framework where Automattic relies on it, otherwise the safeguards in Netlify’s agreement</td></tr>
+              <tr><th scope="row">Our email service provider</th><td>Receiving and storing the emails you send us</td><td>Processor</td><td>Under a data processing agreement; transfers outside the EEA or UK only with one of the safeguards described here</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Where personal data goes to a country without an EU adequacy decision, the transfer is protected by the EU Standard Contractual Clauses, or by the EU–US Data Privacy Framework (European Commission adequacy decision of 10 July 2023) where the provider relies on its certification. For people in the UK, the matching UK safeguards apply: the UK Addendum to the Standard Contractual Clauses or the UK Extension to the Data Privacy Framework. Email us if you would like a copy of these safeguards. You can also check a company’s certification on the <a href="https://www.dataprivacyframework.gov/list" rel="noopener">Data Privacy Framework list</a>.</p>
+      </section>
+
+      <section id="retention">
+        <h2>How long data is kept</h2>
+        <ul>
+          <li><strong>CV content and coach messages:</strong> not kept by YourCVy. Anthropic deletes them within 30 days under its current policy, and later only in the exceptions described under <a href="#anthropic">What Anthropic does with your data</a>.</li>
+          <li><strong>Your draft, photo, settings and any payment reference:</strong> in your browser tab until you close it (some browsers can bring a closed tab back, see <a href="#draft">Your draft, photo and PDF</a>).</li>
+          <li><strong>Server logs:</strong> Netlify’s request logs for a short period under its rules; our function logs, which never contain CV content, for between 1 and 7 days.</li>
+          <li><strong>Abuse counter:</strong> your IP address in working memory only, counted over 10-minute windows and discarded at the latest when the function shuts down.</li>
+          <li><strong>Payment records:</strong> for as long as tax and accounting law requires, usually between 6 and 10 years.</li>
+          <li><strong>Emails and withdrawal-form submissions:</strong> until they are dealt with, at the latest 12 months, unless the law requires us to keep them longer.</li>
+        </ul>
+      </section>
+
+      <section id="automated">
+        <h2>Profiling, security and children</h2>
+        <h3 id="no-automated-decisions">No profiling or automated decisions</h3>
+        <p>We don’t profile you, and we don’t make decisions about you based solely on automated processing (Art. 22 GDPR). The AI only reads your CV and suggests wording. You decide what goes into your CV, and YourCVy plays no part in any employer’s hiring decision.</p>
+        <h3 id="security">Security</h3>
+        <p>Every connection to YourCVy is encrypted with HTTPS. A strict Content Security Policy only allows scripts from our own site and the code libraries described above. Those libraries are pinned to exact versions, and most of them carry an integrity check that makes your browser refuse a modified file. We also keep data to a minimum: no accounts, no database and no CV content in our logs. No system is perfectly secure, so please follow the <a href="#sensitive">sensitive data tip</a> above.</p>
+        <h3 id="children">Children</h3>
+        <p>YourCVy is meant for people preparing job applications and is not aimed at children. If you are under 16, please ask a parent or guardian to help you before you upload a CV or use the AI coach. If you think a child has sent us personal data, for example by email, contact us and we will delete it.</p>
+      </section>
+
+      <section id="rights">
+        <h2>Your rights</h2>
+        <p>Under the GDPR and the UK GDPR you have the right to:</p>
+        <ul>
+          <li>access the personal data we hold about you (Art. 15);</li>
+          <li>have it corrected (Art. 16) or erased (Art. 17);</li>
+          <li>restrict how we use it (Art. 18);</li>
+          <li>receive it in a portable format (Art. 20);</li>
+          <li>object to processing based on our legitimate interests (Art. 21, see below);</li>
+          <li>withdraw your consent at any time, with effect for the future (Art. 7(3)).</li>
+        </ul>
+        <p>To use any of these rights, email <a href="mailto:hello@yourcvy.com">hello@yourcvy.com</a>. We reply within one month. For complex requests this can be extended by two more months, and we will tell you if that happens. We may ask for details to confirm it’s you, such as the email address you used on the payment page.</p>
+        <p>Because we don’t keep CVs, there is usually nothing we can show you or delete: your draft is in your own browser (close the tab to delete it), and Anthropic deletes API data automatically. We can help with payment records, emails and withdrawal-form submissions.</p>
+
+        <div class="callout" id="object">
+          <p class="callout__title"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M5.7 5.7l12.6 12.6"/></svg>Your right to object</p>
+          <p>You can object at any time, on grounds relating to your particular situation, to processing that is based on our legitimate interests (Art. 6(1)(f) GDPR), such as the technical logs. We will then stop, unless we have compelling legitimate grounds that override your interests, rights and freedoms, or we need the data to establish, exercise or defend legal claims (Art. 21 GDPR).</p>
+        </div>
+
+        <h3 id="complaints">Complaints</h3>
+        <p>You have the right to complain to a data protection supervisory authority (Art. 77 GDPR), in particular in the EU or EEA country where you live, where you work or where you think the problem happened. The European Data Protection Board lists <a href="https://www.edpb.europa.eu/about-edpb/our-members_en" rel="noopener">every national authority</a>. In the UK, you can complain to the <a href="https://ico.org.uk/make-a-complaint/" rel="noopener">Information Commissioner’s Office (ICO)</a>. We would be grateful for the chance to help first, so please email us. If you live in the UK, you have the right to complain to us first: we acknowledge every data protection complaint within 30 days, look into it without undue delay and tell you the outcome.</p>
+      </section>
+
+      <section id="changes">
+        <h2>Changes to this policy</h2>
+        <p>We update this policy when the service or the law changes, before a change takes effect wherever we can. The date at the top shows the current version. Our <a href="/terms">terms of service</a> explain the rules for using YourCVy and buying a download.</p>
+      </section>
+
+      <section id="faq">
+        <h2>Questions</h2>
+        <div class="faq">
+          <details class="faq-item">
+            <summary>Is my CV used to train AI?</summary>
+            <div class="faq-a"><p>No. Anthropic’s commercial terms don’t allow it to train its models on the content we send through its API, and YourCVy doesn’t train any models.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>How do I delete my data?</summary>
+            <div class="faq-a"><p>Close the browser tab: your draft, photo and settings are deleted with it. On a shared computer, use a private window or clear this site’s data, because some browsers can restore a closed tab. Anthropic deletes API data automatically within 30 days under its current policy. We keep payment records only because tax law requires it. For anything else, such as an email you sent us, write to <a href="mailto:hello@yourcvy.com">hello@yourcvy.com</a>.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use YourCVy without sending my CV to the AI?</summary>
+            <div class="faq-a"><p>Yes. Open the sample CV and replace the details with your own in the editor. Your content then goes to Anthropic only if you use the AI coach.</p></div>
+          </details>
+          <details class="faq-item">
+            <summary>Why is there no cookie banner?</summary>
+            <div class="faq-a"><p>Because we don’t use cookies, analytics or tracking. The only storage is this tab’s session storage (your draft, a payment reference after a purchase and whether you closed the coach hint), which is strictly necessary and needs no consent.</p></div>
+          </details>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="container">
+    <aside class="related" aria-labelledby="related-h">
+      <h2 id="related-h">Related pages</h2>
+      <ul class="related__list" role="list">
+        <li><a class="related-card" href="/terms"><span class="related-card__kicker">Legal</span><span class="related-card__title">Terms of service</span><span class="related-card__desc">Price, money-back guarantee, right of withdrawal and the AI assistant.</span></a></li>
+        <li><a class="related-card" href="/pricing/"><span class="related-card__kicker">Pricing</span><span class="related-card__title">Pricing</span><span class="related-card__desc">Free previews and AI coach. €5 once per CV download, no subscription.</span></a></li>
+        <li><a class="related-card" href="/about/"><span class="related-card__kicker">About</span><span class="related-card__title">About YourCVy</span><span class="related-card__desc">What YourCVy is, how it works and who it’s for.</span></a></li>
+      </ul>
+    </aside>
+  </div>
+</article>
+
+<section class="section section--flush-top" aria-labelledby="cta-h">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <p class="eyebrow">Ready when you are</p>
+        <h2 id="cta-h">See your CV in a <span class="accent">new layout</span></h2>
+        <p>Upload the CV you already have and preview every layout for free. We don’t keep your CV, and you pay €5 once only if you download the PDF.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--primary btn--lg" href="/#upload">Upload your CV</a>
+        <a class="btn btn--ghost btn--lg" href="/?layout=centered&amp;palette=linen&amp;sample=1">Try the sample CV</a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
-<footer>
-  <div><a href="/">Home</a> · <a href="/terms.html">Terms of Service</a></div>
-  <p style="margin-top:16px">© 2025–2026 YourCVy</p>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div class="site-footer__brand">
+        <a class="logo" href="/" aria-label="YourCVy home">Your<span>CVy</span></a>
+        <p>The AI CV builder for people who already have a CV. Upload yours, restyle it in 18 layouts and 24 colour schemes, polish the wording with an AI coach and download a print-ready PDF for €5. No account, no subscription.</p>
+      </div>
+
+      <nav class="site-footer__col" aria-label="Product">
+        <h2 class="footer-h">Product</h2>
+        <ul role="list">
+          <li><a href="/#upload">Upload your CV</a></li>
+          <li><a href="/cv-templates/">CV templates</a></li>
+          <li><a href="/pricing/">Pricing</a></li>
+          <li><a href="/about/">About YourCVy</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Templates">
+        <h2 class="footer-h">Templates</h2>
+        <ul role="list">
+          <li><a href="/cv-templates/simple-cv-template/">Simple CV</a></li>
+          <li><a href="/cv-templates/cv-template-with-photo/">CV with photo</a></li>
+          <li><a href="/cv-templates/executive-cv-template/">Executive CV</a></li>
+          <li><a href="/cv-templates/creative-cv-template/">Creative CV</a></li>
+          <li><a href="/cv-templates/">All templates</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Guides">
+        <h2 class="footer-h">Guides</h2>
+        <ul role="list">
+          <li><a href="/how-to-write-a-cv/">How to write a CV</a></li>
+          <li><a href="/ats-friendly-cv/">ATS-friendly CV</a></li>
+          <li><a href="/cv-vs-resume/">CV vs resume</a></li>
+          <li><a href="/photo-on-cv/">Photo on a CV</a></li>
+          <li><a href="/european-cv-format/">European CV format</a></li>
+          <li><a href="/cv-personal-statement-examples/">Personal statement examples</a></li>
+          <li><a href="/cv-action-verbs/">CV action verbs</a></li>
+          <li><a href="/how-long-should-a-cv-be/">How long should a CV be</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__col" aria-label="Legal">
+        <h2 class="footer-h">Legal</h2>
+        <ul role="list">
+          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/terms">Terms</a></li>
+          <li><a href="/terms#refunds">Refunds</a></li>
+          <li><a href="/terms#withdraw-how">Withdraw from contract</a></li>
+          <li><a href="mailto:hello@yourcvy.com">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="site-footer__bottom">
+      <p>© <span data-year>2026</span> YourCVy · Your CV, your way.</p>
+      <p>Claude is a trademark of Anthropic, PBC. YourCVy is independent and not affiliated with Anthropic.</p>
+      <p>Accessibility: we aim for WCAG 2.2 AA. Found a barrier? <a href="mailto:hello@yourcvy.com">hello@yourcvy.com</a></p>
+    </div>
+  </div>
 </footer>
 </body>
 </html>

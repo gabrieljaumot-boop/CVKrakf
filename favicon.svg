@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <title>YourCVy</title>
+  <!-- Brand mark: Didone-style "Y" (heavy left arm, thin right arm, bracketed serifs), drawn as a path so it renders without fonts. -->
+  <rect width="64" height="64" rx="14" fill="#0e0e0e"/>
+  <path fill="#c9a84c" d="M11 14H31V17.5H30Q28.5 17.5 29.32 18.76L35 27.5L41.6 18.7Q42.5 17.5 41 17.5H38.5V14H53V17.5H49Q47.5 17.5 46.69 18.77L38.07 32.31Q37 34 37 36V45Q37 46.5 38.5 46.5H44V50H20V46.5H25.5Q27 46.5 27 45V37Q27 35 25.94 33.31L16.8 18.77Q16 17.5 14.5 17.5H11Z"/>
+</svg>

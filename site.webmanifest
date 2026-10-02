@@ -1,13 +1,19 @@
 {
-  "name": "YourCVy — AI CV Builder",
+  "id": "/",
+  "name": "YourCVy – AI CV Builder",
   "short_name": "YourCVy",
-  "description": "Upload your CV in PDF or Word, let AI improve it, and preview 288 professional designs.",
+  "description": "Upload your PDF or Word CV, restyle it in 18 layouts and improve the wording with AI.",
+  "lang": "en-GB",
+  "dir": "ltr",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#f5f0e8",
   "theme_color": "#c9a84c",
+  "categories": ["business", "productivity"],
   "icons": [
-    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
   ]
 }
