@@ -8,13 +8,19 @@
 //
 // Netlify environment variables:
 //   ANTHROPIC_API_KEY      required
-//   ANTHROPIC_MODEL        optional, model for the chat coach   (default claude-sonnet-4-5)
-//   ANTHROPIC_PARSE_MODEL  optional, model for reading CVs      (default = ANTHROPIC_MODEL)
+//   ANTHROPIC_MODEL        optional, model tried first for the chat coach
+//   ANTHROPIC_PARSE_MODEL  optional, model tried first for reading CVs (default = ANTHROPIC_MODEL)
+// If the configured model is unknown to the API (e.g. retired), the function falls
+// back to DEFAULT_MODELS in order, so the AI keeps working without a redeploy.
 //   ALLOWED_ORIGINS        optional, extra comma-separated origins allowed to call this
 
 const ANTHROPIC_URL = 'https://api.anthropic.com/v1/messages';
-const CHAT_MODEL = process.env.ANTHROPIC_MODEL || 'claude-sonnet-4-5';
-const PARSE_MODEL = process.env.ANTHROPIC_PARSE_MODEL || CHAT_MODEL;
+const DEFAULT_MODELS = ['claude-sonnet-5-5', 'claude-haiku-5-5'];
+const uniq = (list) => list.filter((m, i) => m && list.indexOf(m) === i);
+const CHAT_MODELS = uniq([process.env.ANTHROPIC_MODEL, ...DEFAULT_MODELS]);
+const PARSE_MODELS = uniq([process.env.ANTHROPIC_PARSE_MODEL, process.env.ANTHROPIC_MODEL, ...DEFAULT_MODELS]);
+const CHAT_MODEL = CHAT_MODELS[0];
+const PARSE_MODEL = PARSE_MODELS[0];
 
 // Netlify stops synchronous functions after 60 s; give up on Anthropic before that
 // so the browser gets a clean error (and falls back to the local parser).
@@ -29,7 +35,7 @@ const MAX_MESSAGE_CHARS = 10000;
 const MAX_HISTORY_CHARS = 40000;
 
 const TASKS = {
-  chat: { maxTokens: 1024, perWindow: 40 },
+  chat: { maxTokens: 1500, perWindow: 40 }, // headroom in case the model reasons before answering
   parse_text: { maxTokens: 4096, perWindow: 12 },
   parse_pdf: { maxTokens: 4096, perWindow: 12 },
 };
@@ -360,15 +366,21 @@ exports.handler = async function (event) {
   const started = Date.now();
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), UPSTREAM_TIMEOUT_MS);
-  let response, data;
+  let response, data, model;
   try {
-    response = await fetch(ANTHROPIC_URL, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'x-api-key': apiKey, 'anthropic-version': '2023-06-01' },
-      body: JSON.stringify(built.request),
-      signal: controller.signal,
-    });
-    data = await response.json().catch(() => ({}));
+    // Try the models in order; only move on when the API does not know the model.
+    for (model of (task === 'chat' ? CHAT_MODELS : PARSE_MODELS)) {
+      response = await fetch(ANTHROPIC_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'x-api-key': apiKey, 'anthropic-version': '2023-06-01' },
+        body: JSON.stringify({ ...built.request, model }),
+        signal: controller.signal,
+      });
+      data = await response.json().catch(() => ({}));
+      const errType = data && data.error && data.error.type;
+      if (!(response.status === 404 || errType === 'not_found_error')) break;
+      console.error(`[chat] model ${model} not available, trying next`);
+    }
   } catch (err) {
     const timedOut = err && err.name === 'AbortError';
     console.error(`[chat] ${task} ${timedOut ? 'timeout' : 'network error'} after ${Date.now() - started} ms`);
@@ -381,7 +393,7 @@ exports.handler = async function (event) {
 
   // Log metadata only — never CV content or messages.
   const usage = data && data.usage ? ` in=${data.usage.input_tokens} out=${data.usage.output_tokens}` : '';
-  console.log(`[chat] ${task} status=${response.status} ${Date.now() - started}ms${usage} stop=${data && data.stop_reason}`);
+  console.log(`[chat] ${task} model=${model} status=${response.status} ${Date.now() - started}ms${usage} stop=${data && data.stop_reason}`);
 
   if (!response.ok) {
     const type = data && data.error && data.error.type;
@@ -392,10 +404,15 @@ exports.handler = async function (event) {
     return fail(event, 502, 'upstream_rejected', 'The AI could not process this request.');
   }
 
-  const text = (data.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('').trim();
+  // Newer models can return other blocks (e.g. thinking) before the text: keep only text blocks.
+  const text = (Array.isArray(data.content) ? data.content : [])
+    .filter((b) => b && b.type === 'text' && b.text).map((b) => b.text).join('\n\n').trim();
 
   if (task === 'chat') {
-    if (!text) return fail(event, 502, 'empty_reply', 'The AI returned an empty answer.');
+    if (!text) {
+      console.error(`[chat] empty reply stop=${data.stop_reason}`);
+      return fail(event, 502, 'empty_reply', 'The AI returned an empty answer.');
+    }
     return reply(event, 200, { reply: text, truncated: data.stop_reason === 'max_tokens' });
   }
 
